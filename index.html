@@ -1,0 +1,55 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather App</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="weather-container">
+        <h1>Weather App</h1>
+        <p class="subtitle">Check real-time weather anywhere</p>
+
+        <div class="search-box">
+            <input type="text" id="cityInput" placeholder="Enter city name">
+            <button id="searchBtn">Search</button>
+        </div>
+
+        <p id="error" class="error"></p>
+
+        <div class="weather-info" id="weatherInfo">
+            <h2 id="cityName">City Name</h2>
+            <p id="date"></p>
+
+            <img id="weatherIcon" src="" alt="Weather icon">
+
+            <h1 id="temperature">--°C</h1>
+            <h3 id="condition">Weather Condition</h3>
+
+            <div class="details">
+                <div class="detail-card">
+                    <span>Humidity</span>
+                    <h3 id="humidity">--%</h3>
+                </div>
+
+                <div class="detail-card">
+                    <span>Wind Speed</span>
+                    <h3 id="wind">-- km/h</h3>
+                </div>
+
+                <div class="detail-card">
+                    <span>Feels Like</span>
+                    <h3 id="feels">--°C</h3>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
